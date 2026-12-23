@@ -1,0 +1,22 @@
+# KloubyDoma.cz
+
+> Katalog 10 doplňků stravy a pomůcek prodávaných v Česku přes zahraniční prodejce, v 6 kategoriích, s přehledem cen podle balení, postupem objednávky a průvodci pro spotřebitele. KloubyDoma.cz není e-shop — objednávka vždy vzniká přímo u prodejce.
+
+## Hlavní sekce
+- [Katalog produktů](https://www.kloubydoma.cz/produkty/): kompletní přehled 10 sledovaných produktů
+- [Klouby](https://www.kloubydoma.cz/klouby/): průvodci k bolestem kloubů, kolen, kyčlí, ramen a přehled produktů (ArtiZynt, Flexosamine)
+- [Hubnutí](https://www.kloubydoma.cz/hubnuti/): přehled produktů Trimology Diet, Trimoryn a články ke spalovačům tuku
+- [Nervy a svaly](https://www.kloubydoma.cz/nervy/): Nerve Fresh, TheraWolf Neuro Balm
+- [Zuby a dásně](https://www.kloubydoma.cz/zuby/): Dentavive
+- [Mozek a paměť](https://www.kloubydoma.cz/mozek/): Mindvault a přehled prášků na paměť
+- [Pro domácnost](https://www.kloubydoma.cz/domacnost/): Clairlite UV Sanitizer, Derila
+
+## Informace o webu a transparentnost
+- [Jak objednat](https://www.kloubydoma.cz/jak-objednat/): postup objednávky u zahraničních prodejců a na co si dát pozor před platbou
+- [Povaha webu](https://www.kloubydoma.cz/povaha-webu/): partnerský model a způsob výběru nabídek
+- [O projektu](https://www.kloubydoma.cz/about/): redakce a kontakt (`redakce@kloubydoma.cz`)
+- [Obchodní podmínky](https://www.kloubydoma.cz/obchodni-podminky/)
+- [Ochrana osobních údajů](https://www.kloubydoma.cz/ochrana-osobnich-udaju/)
+
+## Technické zdroje
+- [Sitemap](https://www.kloubydoma.cz/sitemap.xml): 50 indexovatelných URL
